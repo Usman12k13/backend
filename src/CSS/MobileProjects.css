@@ -1,0 +1,38 @@
+/* Hero section with gradient */
+.hero-section {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Project card hover animation */
+.project-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 12px;
+}
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Project images zoom on hover */
+.project-img-wrapper {
+  overflow: hidden;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.project-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.project-card:hover .project-img {
+  transform: scale(1.1);
+}
+
+/* Badges styling */
+.badge {
+  font-size: 0.75rem;
+  padding: 0.4em 0.6em;
+  border-radius: 6px;
+}

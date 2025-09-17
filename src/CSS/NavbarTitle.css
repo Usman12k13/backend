@@ -1,0 +1,32 @@
+.navbar-brand {
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+
+  /* Gradient colors */
+  background: linear-gradient(45deg, #ff6b6b, #feca57, #1dd1a1, #5f27cd, #54a0ff);
+  background-size: 200% 200%;
+  
+  /* Make the gradient visible on text */
+  -webkit-background-clip: text;    /* Chrome, Edge, Safari */
+  -webkit-text-fill-color: transparent; /* Chrome, Edge, Safari */
+  
+  /* Fallback for Firefox */
+  color: transparent;
+  background-clip: text;             /* Firefox 94+ */
+  
+  animation: gradientShift 5s ease infinite;
+  display: inline-block;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.1) rotate(-2deg);
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

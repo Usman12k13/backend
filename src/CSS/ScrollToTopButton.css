@@ -1,0 +1,74 @@
+/* Light and Dark Theme Variables */
+:root {
+  --scroll-light-gradient: linear-gradient(45deg, #040050, #06b6d4, #6e5800, #01121b);
+  --scroll-dark-gradient: linear-gradient(45deg, #1f2937, #3b82f6, #35011c, #10b981);
+  --scroll-light-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  --scroll-dark-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Scroll-to-Top Button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 60px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.4s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+  background: var(--scroll-light-gradient);
+  background-size: 400% 400%;
+  box-shadow: var(--scroll-light-shadow);
+  animation: gradientAnimation 8s ease infinite, pulse 2s infinite;
+}
+
+/* Show button */
+.scroll-to-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover effect */
+.scroll-to-top:hover {
+  transform: scale(1.15) rotate(-10deg);
+  box-shadow: 0 12px 25px rgba(79, 70, 229, 0.6),
+              0 12px 25px rgba(6, 182, 212, 0.6);
+}
+
+/* Arrow animation */
+.scroll-to-top svg {
+  transition: transform 0.3s ease;
+}
+
+.scroll-to-top:hover svg {
+  transform: translateY(-5px);
+}
+
+/* Gradient animation */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% { transform: translateY(50px) scale(1); }
+  50% { transform: translateY(50px) scale(1.05); }
+  100% { transform: translateY(50px) scale(1); }
+}
+
+/* Dark mode override */
+body.dark-mode .scroll-to-top {
+  background: var(--scroll-dark-gradient);
+  box-shadow: var(--scroll-dark-shadow);
+}

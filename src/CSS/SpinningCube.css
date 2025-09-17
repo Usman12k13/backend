@@ -1,0 +1,222 @@
+.cube-scene {
+  width: 280px;         /* was 220px */
+  height: 280px;        /* was 220px */
+  perspective: 900px;   /* slightly deeper perspective */
+  margin: 40px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cube {
+  width: 200px;         /* was 160px */
+  height: 200px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: cube-spin 8s linear infinite;
+}
+
+.cube-face {
+  position: absolute;
+  width: 200px;         /* match cube size */
+  height: 200px;
+  background: #222;
+  border: 2px solid #f8b400;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+
+.cube-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  transition: transform 0.3s;
+}
+
+.cube-face:hover {
+  box-shadow: 0 0 32px #6610f2;
+  z-index: 2;
+}
+
+/* translateZ is half of cube size (200px / 2 = 100px) */
+.cube-face-front  { transform: rotateY(0deg) translateZ(100px); }
+.cube-face-back   { transform: rotateY(180deg) translateZ(100px); }
+.cube-face-right  { transform: rotateY(90deg) translateZ(100px); }
+.cube-face-left   { transform: rotateY(-90deg) translateZ(100px); }
+
+@keyframes cube-spin {
+  0%   { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
+/* Text In Cube  */
+.cube-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #222;
+  border: 2px solid #f8b400;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+  text-decoration: none; /* prevent underline on Link */
+  color: inherit;
+  flex-direction: column;
+  position: absolute;
+}
+
+.cube-face-label {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0 0 12px 12px;
+  z-index: 2;
+}
+/* Text Fade in Or Out In Cube */
+.cube-face-label {
+  opacity: 0.85;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cube-face:hover .cube-face-label {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* Home.css Combine with cube */
+/* Base layout for all devices */
+.background-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.background-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 30px 20px;
+  width: 100%;
+  max-width: 1200px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Content Section */
+.content {
+  color: #fff;
+  text-align: center;
+  max-width: 100%;
+}
+
+.content h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 1rem;
+  color: #ccc;
+  margin: 10px 0 16px;
+  line-height: 1.6;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+.fade-in-button {
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out forwards;
+  animation-delay: 0.5s;
+  background-color: #f8b400;
+  color: #000;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fade-in-button:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Cube Container with top margin */
+.cube-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  animation: fadeIn 0.6s ease-in-out forwards;
+  animation-delay: 1s;
+  margin-top: 40px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+
+/* Tablets and above */
+@media (min-width: 768px) {
+  .background-overlay {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px 60px;
+  }
+
+  .content {
+    text-align: left;
+    max-width: 600px;
+    padding-right: 40px;
+  }
+
+  .content h1 {
+    font-size: 3rem;
+  }
+
+  .content p {
+    font-size: 1.1rem;
+  }
+
+  .cube-container {
+    margin-top: 0;
+  }
+}
+
+/* Large desktops */
+@media (min-width: 1200px) {
+  .background-overlay {
+    padding: 60px 80px;
+  }
+}

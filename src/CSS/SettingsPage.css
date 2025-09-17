@@ -1,0 +1,93 @@
+.settings-page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #f1f1f1;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.settings-section {
+  background: #1f1f1f;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.danger-zone {
+  border-top: 2px solid #e53935;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-right: 16px;
+}
+
+.info p {
+  margin: 6px 0;
+}
+
+.btn-secondary,
+.btn-warning,
+.btn-danger {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-secondary {
+  background: #007bff;
+  color: #fff;
+}
+.btn-secondary:hover {
+  background: #0056b3;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.toggle-btn {
+  padding: 6px 12px;
+  border: none;
+  background: #4caf50;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.toggle-btn:hover {
+  background: #388e3c;
+}
+
+.btn-warning {
+  background: #f0ad4e;
+  color: #fff;
+  margin-right: 12px;
+}
+.btn-warning:hover {
+  background: #ec971f;
+}
+
+.btn-danger {
+  background: #d9534f;
+  color: #fff;
+}
+.btn-danger:hover {
+  background: #c9302c;
+}

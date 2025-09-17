@@ -1,0 +1,375 @@
+.about-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ========================= */
+/* Section 1: Intro (Text + Image) */
+/* ========================= */
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.about-image {
+  max-width: 320px;
+  flex-shrink: 0;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.about-heading {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-align: left;
+  background: linear-gradient(
+    270deg,
+    #0d0d0d,
+    #00264e,
+    #005249,
+    #f5f5f5,
+    #0059b8,
+    #0d0d0d
+  );
+  background-size: 600% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: headingGradientFlow 6s linear infinite;
+}
+
+@keyframes headingGradientFlow {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 100% center;
+  }
+}
+
+.about-summary {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #444;
+  max-width: 800px;
+  text-align: left;
+  animation: fadeInUp 0.6s ease-out forwards;
+  transform: translateY(40px);
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ========================= */
+/* Section 2: Cards */
+/* ========================= */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: background 0.6s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  background-image: linear-gradient(
+    145deg,
+    #1a1a1a,
+    #444,
+    #ddd,
+    #fff,
+    #444,
+    #1a1a1a
+  );
+  background-size: 300% 300%;
+  background-position: center center;
+  transform: translateY(40px);
+  opacity: 0;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.card:hover {
+  background-position: right center;
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.card ul {
+  padding: 0;
+  list-style: none;
+}
+
+.card ul li {
+  color: #ffffff;
+  margin-bottom: 10px;
+  transition: all 0.4s ease;
+}
+
+.card ul li:hover {
+  color: transparent;
+  background: linear-gradient(to right, #1a1a1a, #999, #eee, #999, #1a1a1a);
+  background-clip: text;
+  -webkit-background-clip: text;
+  transform: translateX(5px);
+}
+
+/* ========================= */
+/* Connect Button */
+/* ========================= */
+.contact-link {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #032c9b;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* ========================= */
+/* Responsive Layout */
+/* ========================= */
+@media (min-width: 992px) {
+  .about-intro {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+
+  .about-heading,
+  .about-summary {
+    text-align: left;
+  }
+}
+
+@media (max-width: 991px) {
+  .about-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-heading {
+    font-size: 2.4rem;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .about-summary {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 20px;
+    max-width: 95%;
+  }
+
+  .about-image {
+    max-width: 90%;
+    margin: 20px 0;
+  }
+
+  .about-img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .about-text {
+    padding: 0;
+  }
+
+  .card h2 {
+    text-align: center;
+  }
+}
+
+/* About Me And Paragraph Into Card */
+/* ========================= */
+/* About Intro Card Background */
+/* ========================= */
+.about-intro-card {
+  background-color: #fff; /* White card background */
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: 0 auto 60px auto; /* Center card and add bottom spacing */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Dark mode card */
+body.dark-mode .about-intro-card {
+  background-color: #1f2937;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Adjust heading and paragraph inside the card */
+.about-intro-card .about-heading {
+  text-align: center;
+}
+
+.about-intro-card .about-summary {
+  text-align: center;
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* div background remove */
+.about-section {
+  padding: 60px 20px;
+  background-color: transparent; /* Removed the background color */
+}
+
+
+/* ========================= */
+/* About Cards with Moving Gradient + Hover */
+/* ========================= */
+.about-cards .card {
+  position: relative;   /* for gradient overlay */
+  background: none;     /* remove static background */
+  overflow: hidden;     /* prevent gradient overflow */
+  border-radius: 20px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: all 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Gradient overlay */
+.about-cards .card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;  /* double width for smooth diagonal slide */
+  height: 200%; /* double height for diagonal effect */
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.85) 50%,
+    rgb(255, 253, 253) 50%
+  );
+  z-index: 0;
+  border-radius: 20px;
+  animation: slideGradient 12s ease-in-out infinite alternate;
+}
+
+/* Slide gradient animation */
+@keyframes slideGradient {
+  0%   { transform: translate(0%, 0%) rotate(0deg); }
+  50%  { transform: translate(-20%, -20%) rotate(180deg); }
+  100% { transform: translate(0%, 0%) rotate(360deg); }
+}
+
+/* Hover Effects */
+.about-cards .card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Slight gradient speed-up on hover */
+.about-cards .card:hover::before {
+  animation-duration: 6s;
+}
+
+/* Keep content above overlay */
+.about-cards .card > * {
+  position: relative;
+  z-index: 1;
+  mix-blend-mode: normal; /* ensures text remains visible */
+}
+
+/* Card headings */
+.about-cards .card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Card lists */
+.about-cards .card ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.about-cards .card ul li {
+  margin-bottom: 8px;
+}
+
+/* ========================= */
+/* Responsive */
+@media (max-width: 991px) {
+  .about-cards .card {
+    padding: 20px 18px;
+  }
+
+  .about-cards .card h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-cards .card {
+    padding: 18px 15px;
+  }
+
+  .about-cards .card h2 {
+    font-size: 1.1rem;
+  }
+}

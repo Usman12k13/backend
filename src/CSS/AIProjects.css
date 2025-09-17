@@ -1,0 +1,186 @@
+/* 🌌 Container */
+.aiprojects-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  padding: 3rem 1rem;
+}
+
+/* 🌟 Title */
+.aiprojects-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #ff6ec4, #4841ff, #42a5f5);
+  
+ 
+}
+
+/* ✨ Subtitle */
+.aiprojects-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 400;
+  max-width: 800px;
+  margin: 0 auto 2.5rem auto;
+  line-height: 1.6;
+  color: #ddd;
+  opacity: 0.9;
+  padding: 0 1rem;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* 🔥 Category Tabs */
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.tab-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #bbb;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.tab-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.tab-btn.active {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  box-shadow: 0 4px 20px rgba(241, 7, 163, 0.5);
+}
+
+/* 🎴 Cards Grid */
+.cards-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  padding: 0 1rem;
+}
+
+/* 📦 Card */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  transition: all 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  border-color: #7b2ff7;
+  box-shadow: 0 10px 25px rgba(123, 47, 247, 0.3);
+}
+
+/* 🖼 Image */
+.card-img-wrapper {
+  background: linear-gradient(120deg, #7b2ff7, #f107a3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.card-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: white;
+  padding: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+/* 📑 Card Body */
+.card-body {
+  padding: 1rem;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.card-desc {
+  font-size: 0.9rem;
+  color: #aaa;
+  line-height: 1.4;
+}
+
+/* 🔙 Back Button */
+.back-btn-wrapper {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.back-btn {
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #7b2ff7, #f107a3, #42a5f5);
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(123, 47, 247, 0.5);
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 30px rgba(241, 7, 163, 0.6);
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .aiprojects-title {
+    font-size: 2rem;
+  }
+  .aiprojects-subtitle {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  .cards-grid {
+    gap: 1rem;
+  }
+  .card-title {
+    font-size: 1rem;
+  }
+  .card-desc {
+    font-size: 0.85rem;
+  }
+}

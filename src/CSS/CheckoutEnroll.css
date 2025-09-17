@@ -1,0 +1,169 @@
+/* ============================= */
+/* === Checkout Enroll Page ==== */
+/* ============================= */
+
+.checkout-enroll-page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #121212;
+  border-radius: 12px;
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.8s ease;
+}
+
+/* Fade-in animation on load */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ----------------------------- */
+/* Back Button Styling */
+/* ----------------------------- */
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #00bcd4;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #00e5ff;
+  text-decoration: underline;
+}
+
+/* ----------------------------- */
+/* Heading with animated gradient */
+/* ----------------------------- */
+
+.heading-bg-gradient {
+  font-size: 30px;
+  font-weight: 700;
+  background: linear-gradient(270deg, #00bcd4, #2196f3, #00bcd4);
+  background-size: 600% 600%;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 30px;
+  animation: gradientFlow 8s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ----------------------------- */
+/* Course Detail Card */
+/* ----------------------------- */
+
+.checkout-details-card {
+  display: flex;
+  gap: 24px;
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  color: #fff;
+  flex-wrap: wrap;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.checkout-details-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+
+.checkout-course-image {
+  width: 220px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ----------------------------- */
+/* Course Info */
+/* ----------------------------- */
+
+.checkout-info {
+  flex: 1;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.checkout-info p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #e0e0e0;
+}
+
+/* ----------------------------- */
+/* Buttons - Shared Style */
+/* ----------------------------- */
+
+.enroll-button,
+.confirm-enroll-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #00c853, #64dd17);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.enroll-button:hover,
+.confirm-enroll-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 200, 83, 0.3);
+  background: linear-gradient(90deg, #43a047, #76ff03);
+}
+
+/* ----------------------------- */
+/* Responsive Design */
+/* ----------------------------- */
+
+@media (max-width: 768px) {
+  .checkout-details-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .checkout-course-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .checkout-info {
+    width: 100%;
+  }
+
+  .heading-bg-gradient {
+    font-size: 24px;
+    text-align: center;
+    width: 100%;
+  }
+}

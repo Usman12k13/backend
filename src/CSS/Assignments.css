@@ -1,0 +1,213 @@
+/* Container */
+.assignments-container {
+  padding: 40px 20px;
+  background: #0f0f0f;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.assignments-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #60a5fa, #34d399);
+}
+
+/* Grid Layout */
+.assignments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* Card */
+.assignment-card {
+  background: linear-gradient(145deg, #1f1f1f, #2a2a2a);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.assignment-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* Header */
+.assignment-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.assignment-icon {
+  font-size: 2rem;
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.1);
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assignment-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.assignment-meta {
+  font-size: 0.9rem;
+  color: #bbbbbb;
+  margin-top: 4px;
+}
+
+.assignment-date {
+  margin-right: 6px;
+}
+
+.assignment-level {
+  font-weight: 500;
+  color: #60a5fa;
+}
+
+/* Progress Bar */
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #2a2a2a;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-filled {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  font-size: 0.8rem;
+  color: #ffffff;
+  width: 35px;
+  text-align: right;
+}
+
+/* Footer */
+.assignment-footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  min-width: 90px;
+}
+
+.status-badge.completed {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+.status-badge.pending {
+  background: #eab308;
+  color: #ffffff;
+}
+
+.status-badge.overdue {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/* Buttons - Equal Size & Horizontal Alignment */
+.details-btn,
+.secondary-btn {
+  padding: 10px 0;
+  width: 140px;          /* Equal width */
+  height: 45px;          /* Equal height */
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-btn {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: #ffffff;
+}
+
+.details-btn:hover {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  transform: scale(1.05);
+}
+
+.secondary-btn {
+  background: linear-gradient(90deg, #f97316, #ea580c);
+  color: #ffffff;
+}
+
+.secondary-btn:hover {
+  background: linear-gradient(90deg, #ea580c, #c2410c);
+  transform: scale(1.05);
+}
+
+/* Button Container Fix for Horizontal Alignment */
+.assignment-footer > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .assignments-list {
+    grid-template-columns: 1fr;
+  }
+
+  .assignment-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .details-btn,
+  .secondary-btn {
+    width: 100%;      /* Full width on mobile */
+    height: 45px;     /* Keep same height */
+  }
+
+  .assignment-footer > div {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,52 @@
+/* Dropdown container */
+.nav-item.position-relative {
+  position: relative; /* needed for child absolute dropdown */
+}
+
+/* Dropdown menu appears outside navbar */
+.nav-item .dropdown-menu {
+  position: absolute;
+  top: 100%; /* below parent link */
+  left: 0;
+  z-index: 9999;
+  min-width: 220px;
+  display: none;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  background-color: #fff;  /* light theme */
+  color: #333;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode for dropdown */
+.navbar-dark .nav-item .dropdown-menu {
+  background-color: #222;
+  color: #fff;
+}
+
+/* Show dropdown via React state (add 'show' class) */
+.nav-item .dropdown-menu.show {
+  display: block;
+}
+
+/* Dropdown items */
+.nav-item .dropdown-item {
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Hover effect for dropdown items */
+.nav-item .dropdown-item:hover {
+  background-color: #ffc107;
+  color: #000 !important;
+  transform: translateX(3px);
+}
+
+/* Optional: small arrow for dropdown */
+.nav-item .dropdown-arrow::after {
+  content: "▾";
+  margin-left: 4px;
+  font-size: 0.8rem;
+}

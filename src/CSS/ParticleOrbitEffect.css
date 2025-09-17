@@ -1,0 +1,18 @@
+/* Fullscreen particle background */
+.particle-orbit-effect {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none; /* Don't block interactions */
+  overflow: hidden;
+}
+
+/* Optional: smooth fade-in animation */
+.particle-orbit-effect canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

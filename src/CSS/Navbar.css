@@ -1,0 +1,97 @@
+/* lOGO */
+/* Logo container for alignment */
+.navbar-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between logo and brand */
+}
+
+/* Logo image */
+.navbar-logo {
+  height: 50px;          /* Professional size */
+  width: auto;           /* Keep aspect ratio */
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-logo:hover {
+  transform: scale(1.05); /* Slight zoom on hover */
+  filter: brightness(1.2); /* Brighten on hover */
+}
+
+/* Brand text next to logo */
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: inherit;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .navbar-logo {
+    height: 40px;
+  }
+
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+
+  .navbar-logo-container {
+    justify-content: center;
+  }
+}
+/* lOGO End */
+.navbar-brand {
+  white-space: nowrap;
+  text-align: center;
+  flex: 1;
+}
+
+.dropdown-toggle.w-100 {
+  white-space: nowrap;
+}
+
+.form-control {
+  min-width: 150px;
+}
+
+/* Navbar container */
+.navbar {
+  position: relative;
+  overflow: visible; /* IMPORTANT: allow dropdown to escape */
+  z-index: 1000;
+}
+
+
+/* Container content above pseudo */
+.navbar > .container-fluid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Animated background (optional, can remove if not needed) */
+.navbar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 50%;
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60'),
+                    url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=800&q=60');
+  background-size: cover;
+  background-repeat: repeat;
+  opacity: 0.15;
+  z-index: 0;
+  animation: moveBg 60s linear infinite;
+}
+
+@keyframes moveBg {
+  0% { transform: translate(0,0) rotate(0deg); }
+  50% { transform: translate(-50%, -50%) rotate(180deg); }
+  100% { transform: translate(0,0) rotate(360deg); }
+}
+

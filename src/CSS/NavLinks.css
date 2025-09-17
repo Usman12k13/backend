@@ -1,0 +1,30 @@
+.nav-box {
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Hover effect for nav links */
+.nav-box:hover {
+  background-color: #ffc107; /* golden hover */
+  color: #000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Brand hover effect */
+.brand-hover:hover {
+  color: #0dcaf0 !important; /* cyan-ish hover */
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* Navbar animated background */
+.navbar {
+  position: relative;
+  overflow: visible; /* IMPORTANT: allow dropdown to escape */
+  z-index: 1000;
+}
